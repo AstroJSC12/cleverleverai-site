@@ -1,0 +1,13 @@
+.git
+.gitignore
+.assetsignore
+.wrangler
+.dev.vars
+.dev.vars.*
+.env
+.env.*
+.DS_Store
+node_modules
+wrangler.jsonc
+wrangler.toml
+README.md

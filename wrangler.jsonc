@@ -1,0 +1,11 @@
+{
+  // Must match the Worker name in the Cloudflare dashboard.
+  "name": "cleverleverai-site",
+  "compatibility_date": "2026-12-24",
+  "assets": {
+    "directory": "."
+  },
+  "preview_urls": true,
+  // Required by `wrangler preview`, which Workers Builds runs for pull requests.
+  "previews": {}
+}
