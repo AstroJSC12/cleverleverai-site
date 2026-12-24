@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CleverLeverAI — Hire Your First AI Employee in 60 Minutes</title>
+  <meta
+    name="description"
+    content="Hands-on, zero-code Grok Bot setup and coaching for small business owners and busy operators. Bring one repetitive task and leave with a working AI assistant in 60 minutes."
+  />
+  <link rel="canonical" href="https://cleverleverai.com/" />
+  <meta name="theme-color" content="#FAF9F6" id="meta-theme-color" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://cleverleverai.com/" />
+  <meta property="og:site_name" content="CleverLeverAI" />
+  <meta property="og:title" content="CleverLeverAI — Hire Your First AI Employee in 60 Minutes" />
+  <meta
+    property="og:description"
+    content="Hands-on Grok Bot setup and coaching for small business owners and busy operators. Zero code required."
+  />
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:site" content="@CleverLeverAI" />
+  <meta name="twitter:title" content="CleverLeverAI — Hire Your First AI Employee in 60 Minutes" />
+  <meta
+    name="twitter:description"
+    content="Hands-on Grok Bot setup and coaching for small business owners and busy operators. Zero code required."
+  />
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem('cleverleverai-theme') === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+          var meta = document.getElementById('meta-theme-color');
+          if (meta) meta.setAttribute('content', '#0B1120');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="#" aria-label="CleverLeverAI Home">
+        <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="nav-gold" x1="10" y1="54" x2="54" y2="10" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#B8922A" />
+              <stop offset="50%" stop-color="#D4AF37" />
+              <stop offset="100%" stop-color="#F0D272" />
+            </linearGradient>
+            <radialGradient id="nav-orb" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95" />
+              <stop offset="45%" stop-color="#F8FAFC" stop-opacity="0.45" />
+              <stop offset="100%" stop-color="#E5C158" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+          <rect width="64" height="64" rx="14" fill="#0B1120" />
+          <rect x="1" y="1" width="62" height="62" rx="13" stroke="#D4AF37" stroke-opacity="0.42" stroke-width="1.5" />
+          <circle cx="46" cy="20" r="13" fill="url(#nav-orb)" />
+          <circle cx="46" cy="20" r="6.5" fill="#F8FAFC" />
+          <path d="M13 43.5L47.5 29" stroke="url(#nav-gold)" stroke-width="4.2" stroke-linecap="round" />
+          <polygon points="31,37.5 23,51 39,51" fill="url(#nav-gold)" />
+          <line x1="13" y1="51" x2="51" y2="51" stroke="#D4AF37" stroke-opacity="0.35" stroke-width="1.5" stroke-linecap="round" />
+        </svg>
+        <span>CleverLever<span class="brand-accent">AI</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#how-it-works">How It Works</a>
+        <a href="#case-study">Case Study</a>
+        <a href="#offers">Offers</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          class="theme-toggle"
+          type="button"
+          id="theme-toggle"
+          aria-label="Switch to dark mode"
+          aria-pressed="false"
+          title="Toggle light/dark mode"
+        >
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" />
+            <line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" />
+            <line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+          </svg>
+        </button>
+        <a
+          class="btn btn-primary btn-sm"
+          href="https://calendly.com/cleverleverai/first-hire-session"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Book Free Session
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Toggle navigation menu"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-menu" class="mobile-menu" aria-label="Mobile navigation">
+    <div class="mobile-menu-links">
+      <a href="#how-it-works">How It Works</a>
+      <a href="#case-study">Case Study</a>
+      <a href="#offers">Offers</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <a
+      class="btn btn-primary"
+      href="https://calendly.com/cleverleverai/first-hire-session"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Book Free Session
+    </a>
+  </div>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="hero-eyebrow">Grok Bot Setup &amp; Coaching · Zero Code</p>
+        <h1>Hire your first AI employee in 60 minutes.</h1>
+        <p class="hero-subhead">
+          Hands-on Grok Bot setup and coaching for small business owners and busy operators.
+          Bring one repetitive task you hate doing — leave with a working AI assistant running
+          on your real workflow.
+        </p>
+        <div class="hero-cta-group">
+          <a
+            class="btn btn-primary btn-lg"
+            href="https://calendly.com/cleverleverai/first-hire-session"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Book Your Free First Hire Session
+          </a>
+          <a class="btn btn-secondary btn-lg" href="#how-it-works">
+            See How It Works
+          </a>
+        </div>
+        <p class="hero-note">
+          <span class="hero-note-dot" aria-hidden="true"></span>
+          Limited to 3 free 60-minute sessions per week.
+        </p>
+      </div>
+    </section>
+
+    <!-- Case Study -->
+    <section id="case-study" class="section section-alt">
+      <div class="container">
+        <div class="case-card">
+          <p class="eyebrow">Real-World Proof</p>
+          <h2>A multi-property Airbnb business, automated in one afternoon.</h2>
+          <p class="case-copy">
+            Built a no-code Grok Bot setup for a non-technical multi-property short-term rental
+            host in about four hours — automating guest messaging, Zillow and Facebook Marketplace
+            listings, and weekly repetitive admin. Zero code required.
+          </p>
+          <div class="proof-grid">
+            <div class="proof-chip">
+              <span class="proof-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                </svg>
+              </span>
+              <span class="proof-label">Guest Messaging Automated</span>
+            </div>
+            <div class="proof-chip">
+              <span class="proof-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="18" rx="2" />
+                  <line x1="16" y1="2" x2="16" y2="6" />
+                  <line x1="8" y1="2" x2="8" y2="6" />
+                  <line x1="3" y1="10" x2="21" y2="10" />
+                </svg>
+              </span>
+              <span class="proof-label">Listings &amp; Weekly Admin Handled</span>
+            </div>
+            <div class="proof-chip">
+              <span class="proof-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9" />
+                  <polyline points="12 7 12 12 15.5 14" />
+                </svg>
+              </span>
+              <span class="proof-label">Built in ~4 Hours (Zero Code)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">How It Works</p>
+          <h2>How the Free 60-Minute First Hire Session Works</h2>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-number">01</span>
+            <h3>Pick your biggest time drain</h3>
+            <p>
+              Fill out a quick 5-question form when you book so we target the most repetitive
+              weekly task right away.
+            </p>
+          </article>
+
+          <article class="step-card">
+            <span class="step-number">02</span>
+            <h3>Build your first AI employee live</h3>
+            <p>
+              You stay in the driver's seat while I coach you step-by-step: name the bot, connect
+              one real app, and set up its first routine on your actual data.
+            </p>
+          </article>
+
+          <article class="step-card">
+            <span class="step-number">03</span>
+            <h3>Leave with a working bot + roadmap</h3>
+            <p>
+              Walk away with one live AI assistant already working for you, plus a custom list of
+              3–5 high-leverage workflows to automate next.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Offers -->
+    <section id="offers" class="section section-alt">
+      <div class="container">
+        <div class="section-header section-header-center">
+          <p class="eyebrow">Offers</p>
+          <h2>Ways We Can Work Together</h2>
+        </div>
+
+        <div class="offers-grid">
+          <article class="offer-card">
+            <h3 class="offer-name">First Hire Session</h3>
+            <p class="offer-price">Free</p>
+            <p class="offer-meta">60 minutes</p>
+            <ul class="offer-list">
+              <li>
+                <svg class="offer-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span>Build 1 live bot on 1 real app</span>
+              </li>
+              <li>
+                <svg class="offer-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span>Leave with a working assistant + 3–5 next-step ideas</span>
+              </li>
+              <li>
+                <svg class="offer-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span>Capped at 3/week</span>
+              </li>
+            </ul>
+            <a
+              class="btn btn-primary btn-sm"
+              href="https://calendly.com/cleverleverai/first-hire-session"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Book Free Session
+            </a>
+          </article>
+
+          <article class="offer-card">
+            <h3 class="offer-name">Starter Setup</h3>
+            <p class="offer-price">$300–$500</p>
+            <p class="offer-meta">One-time setup</p>
+            <ul class="offer-list">
+              <li>
+                <svg class="offer-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span>1 dedicated bot for 1 core job</span>
+              </li>
+              <li>
+                <svg class="offer-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span>2 custom routines</span>
+              </li>
+              <li>
+                <svg class="offer-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span>Up to 2 connected apps</span>
+              </li>
+              <li>
+                <svg class="offer-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span>30-min handoff + one-page how-to playbook</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="offer-card offer-card-featured">
+            <span class="offer-badge">Most Popular</span>
+            <h3 class="offer-name">Business Suite</h3>
+            <p class="offer-price">$1,500–$2,500</p>
+            <p class="offer-meta">Full operational build</p>
+            <ul class="offer-list">
+              <li>
+                <svg class="offer-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span>3–5 bots working together across your operations (multi-property STR style)</span>
+              </li>
+              <li>
+                <svg class="offer-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span>Custom routines &amp; full app connectors</span>
+              </li>
+              <li>
+                <svg class="offer-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span>Playbook + 60-min handoff</span>
+              </li>
+              <li>
+                <svg class="offer-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span>2 weeks of tuning and fixes</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="offer-card">
+            <h3 class="offer-name">Ongoing Care</h3>
+            <p class="offer-price">$100–$250/mo</p>
+            <p class="offer-meta">Monthly retainer</p>
+            <ul class="offer-list">
+              <li>
+                <svg class="offer-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span>Monthly check-in</span>
+              </li>
+              <li>
+                <svg class="offer-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span>Adjustments as your workflow evolves</span>
+              </li>
+              <li>
+                <svg class="offer-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span>1 new routine per month</span>
+              </li>
+              <li>
+                <svg class="offer-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                <span>Priority fixes</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="offers-footer">
+          <a
+            class="btn btn-primary btn-lg"
+            href="https://calendly.com/cleverleverai/first-hire-session"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Book Your Free First Hire Session
+          </a>
+          <p class="offers-footer-note">
+            Every engagement starts with a free 60-minute session so you see real results first.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Book Your Session -->
+    <section id="book" class="section">
+      <div class="container">
+        <div class="section-header section-header-center">
+          <p class="eyebrow">Book Your Session</p>
+          <h2>Schedule your free 60-minute First Hire Session.</h2>
+        </div>
+
+        <div class="booking-wrap">
+          <div
+            id="calendly-widget"
+            class="calendly-inline-widget"
+            data-url="https://calendly.com/cleverleverai/first-hire-session?hide_gdpr_banner=1&background_color=ffffff&text_color=0f172a&primary_color=b8860b"
+            style="min-width:320px;height:700px;"
+          ></div>
+        </div>
+
+        <div class="booking-fallback">
+          <p>Calendar not loading? Open the booking page directly:</p>
+          <a
+            class="btn btn-secondary"
+            href="https://calendly.com/cleverleverai/first-hire-session"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Open Calendly in a New Tab
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section section-alt">
+      <div class="container">
+        <div class="section-header section-header-center">
+          <p class="eyebrow">FAQ</p>
+          <h2>Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>
+              <span>Do I need to know how to code?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </summary>
+            <p class="faq-answer">
+              No — built specifically for non-technical business owners and operators.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>What do I need before the free session?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </summary>
+            <p class="faq-answer">
+              Install Grok Bot ahead of time and bring one repetitive task you want off your plate.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>What happens after the free session?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </summary>
+            <p class="faq-answer">
+              Keep building on your own with your custom roadmap, or hire CleverLeverAI to build
+              out your full setup.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Who controls my accounts and data?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </summary>
+            <p class="faq-answer">
+              Everything is built inside your own Grok Bot account and your own apps — you stay in
+              full control.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#" aria-label="CleverLeverAI Home">
+        <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="foot-gold" x1="10" y1="54" x2="54" y2="10" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#B8922A" />
+              <stop offset="50%" stop-color="#D4AF37" />
+              <stop offset="100%" stop-color="#F0D272" />
+            </linearGradient>
+            <radialGradient id="foot-orb" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95" />
+              <stop offset="45%" stop-color="#F8FAFC" stop-opacity="0.45" />
+              <stop offset="100%" stop-color="#E5C158" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+          <rect width="64" height="64" rx="14" fill="#0B1120" />
+          <rect x="1" y="1" width="62" height="62" rx="13" stroke="#D4AF37" stroke-opacity="0.42" stroke-width="1.5" />
+          <circle cx="46" cy="20" r="13" fill="url(#foot-orb)" />
+          <circle cx="46" cy="20" r="6.5" fill="#F8FAFC" />
+          <path d="M13 43.5L47.5 29" stroke="url(#foot-gold)" stroke-width="4.2" stroke-linecap="round" />
+          <polygon points="31,37.5 23,51 39,51" fill="url(#foot-gold)" />
+          <line x1="13" y1="51" x2="51" y2="51" stroke="#D4AF37" stroke-opacity="0.35" stroke-width="1.5" stroke-linecap="round" />
+        </svg>
+        <span>CleverLever<span class="brand-accent">AI</span></span>
+      </a>
+
+      <div class="footer-links">
+        <a href="https://x.com/CleverLeverAI" target="_blank" rel="noopener noreferrer">@CleverLeverAI on X</a>
+        <a href="https://calendly.com/cleverleverai/first-hire-session" target="_blank" rel="noopener noreferrer">Book Free Session</a>
+      </div>
+
+      <p class="footer-copy">&copy; 2026 CleverLeverAI</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var STORAGE_KEY = 'cleverleverai-theme';
+      var CALENDLY_URLS = {
+        light: 'https://calendly.com/cleverleverai/first-hire-session?hide_gdpr_banner=1&background_color=ffffff&text_color=0f172a&primary_color=b8860b',
+        dark: 'https://calendly.com/cleverleverai/first-hire-session?hide_gdpr_banner=1&background_color=0f172a&text_color=f8fafc&primary_color=d4af37'
+      };
+
+      var root = document.documentElement;
+      var metaTheme = document.getElementById('meta-theme-color');
+      var themeBtn = document.getElementById('theme-toggle');
+      var calendlyEl = document.getElementById('calendly-widget');
+
+      function getCurrentTheme() {
+        return root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+      }
+
+      function syncThemeUI(theme, reinitCalendly) {
+        var isDark = theme === 'dark';
+        if (isDark) {
+          root.setAttribute('data-theme', 'dark');
+        } else {
+          root.removeAttribute('data-theme');
+        }
+        if (metaTheme) {
+          metaTheme.setAttribute('content', isDark ? '#0B1120' : '#FAF9F6');
+        }
+        if (themeBtn) {
+          themeBtn.setAttribute('aria-pressed', String(isDark));
+          themeBtn.setAttribute('aria-label', isDark ? 'Switch to light mode' : 'Switch to dark mode');
+        }
+        if (calendlyEl) {
+          var url = CALENDLY_URLS[theme];
+          calendlyEl.setAttribute('data-url', url);
+          if (reinitCalendly && window.Calendly && typeof window.Calendly.initInlineWidget === 'function') {
+            calendlyEl.innerHTML = '';
+            window.Calendly.initInlineWidget({ url: url, parentElement: calendlyEl });
+          }
+        }
+      }
+
+      syncThemeUI(getCurrentTheme(), false);
+
+      if (themeBtn) {
+        themeBtn.addEventListener('click', function () {
+          var next = getCurrentTheme() === 'dark' ? 'light' : 'dark';
+          try {
+            localStorage.setItem(STORAGE_KEY, next);
+          } catch (e) {}
+          syncThemeUI(next, true);
+        });
+      }
+
+      var navToggle = document.querySelector('.nav-toggle');
+      var mobileMenu = document.getElementById('mobile-menu');
+      if (navToggle && mobileMenu) {
+        navToggle.addEventListener('click', function () {
+          var expanded = navToggle.getAttribute('aria-expanded') === 'true';
+          navToggle.setAttribute('aria-expanded', String(!expanded));
+          mobileMenu.classList.toggle('is-open', !expanded);
+        });
+
+        mobileMenu.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            navToggle.setAttribute('aria-expanded', 'false');
+            mobileMenu.classList.remove('is-open');
+          });
+        });
+      }
+    })();
+  </script>
+  <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+</body>
+</html>
