@@ -1,6 +1,6 @@
 # CleverLeverAI Landing Page
 
-Static single-page marketing site for [CleverLeverAI](https://cleverleverai.com) — zero-code Grok Bot setup and coaching for small business owners and busy operators.
+Static single-page marketing site for [CleverLeverAI](https://cleverleverai.com): zero-code Grok Bot and voice AI implementation for business owners and busy operators.
 
 ## Structure
 
